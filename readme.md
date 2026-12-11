@@ -72,8 +72,6 @@ https://github.com/liujia20031202-art/event-transcript-curation
 2. 生成单份 .docx 汇编（不加静态目录），并用黄色高亮标出新颖观点与高质量 Q&A。
 ```
 
-更多调用模板、飞书导入技巧、团队协作约定与常见问题排查，请查看：
-👉 **[同事部署与使用说明（DEPLOYMENT-AND-USAGE.md）](https://www.google.com/search?q=.%2FDEPLOYMENT-AND-USAGE.md)**
 
 ---
 
